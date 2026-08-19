@@ -1,0 +1,16 @@
+# Entorno y dependencias locales
+venv/
+.deps/
+
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+
+# Estado y registros locales de la aplicación
+.runtime_config/
+*.log
+
+# Archivos del sistema y del editor
+.DS_Store
+.idea/
+.vscode/
